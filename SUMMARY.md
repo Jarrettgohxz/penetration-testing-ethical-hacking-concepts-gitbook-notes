@@ -235,6 +235,7 @@
     * [7. Further research](iot-hardware-hacking/research-projects/linksys-e1200-v2/7.-further-research.md)
   * [Nokia Wifi Beacon 1](iot-hardware-hacking/research-projects/nokia-wifi-beacon-1/README.md)
     * [1. Hardware overview](iot-hardware-hacking/research-projects/nokia-wifi-beacon-1/1.-hardware-overview.md)
+    * [References](iot-hardware-hacking/research-projects/nokia-wifi-beacon-1/references.md)
 * [Nmap Scripting Engine (NSE)](iot-hardware-hacking/nmap-scripting-engine-nse/README.md)
   * [Case study 1 (Linksys E1200 router)](iot-hardware-hacking/nmap-scripting-engine-nse/case-study-1-linksys-e1200-router.md)
 
