@@ -1,6 +1,6 @@
 # IoT Hacking Techniques & Methodologies
 
-## PENDING VIDEO, LABS, RESOURCE CREATION -  DO REFER TO THE 'Basic Concepts for IoT Hacking' section instead!
+## The video and labs for this section is still not complete -  Do refer to the 'Basic Concepts for IoT Hacking' section first&#x20;
 
 
 
