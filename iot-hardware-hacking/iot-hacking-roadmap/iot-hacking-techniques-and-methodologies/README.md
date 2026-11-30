@@ -42,7 +42,7 @@ View the **full video series** here:
 
 
 
-3. **Software Bill Of Materials** (**SBOM**)
+3. **Third-party Software License Notice**
 
 * ...
 
