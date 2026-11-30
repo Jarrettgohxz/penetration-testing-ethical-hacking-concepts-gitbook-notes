@@ -189,7 +189,7 @@
     * [7. Vulnerability research + Exploit development](iot-hardware-hacking/iot-hacking-roadmap/iot-hacking-techniques-and-methodologies/7.-vulnerability-research-+-exploit-development.md)
     * [8. Putting it all together: Final lab challenge!](iot-hardware-hacking/iot-hacking-roadmap/iot-hacking-techniques-and-methodologies/8.-putting-it-all-together-final-lab-challenge.md)
     * [9. Additional practice: IoT hacking labs + writeups](iot-hardware-hacking/iot-hacking-roadmap/iot-hacking-techniques-and-methodologies/9.-additional-practice-iot-hacking-labs-+-writeups.md)
-* [🔥 Advanced IoT Hacking Topics](iot-hardware-hacking/advanced-iot-hacking-topics.md)
+* [🔥 Additional IoT Hacking Techniques](iot-hardware-hacking/advanced-iot-hacking-topics.md)
 * [Resource](iot-hardware-hacking/resource/README.md)
   * [Additional](iot-hardware-hacking/resource/additional.md)
   * [General](iot-hardware-hacking/resource/general.md)

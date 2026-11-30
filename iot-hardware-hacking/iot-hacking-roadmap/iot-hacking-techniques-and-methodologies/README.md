@@ -4,11 +4,11 @@
 
 
 
-I have curated a roadmap for those who wants to get started in IoT hacking. It contains everything I have learnt while researching on the [Linksys E1200](https://jarrettgxz-sec.gitbook.io/penetration-testing-ethical-hacking-concepts/iot-hardware-hacking/research-projects/linksys-e1200-v2) v2 router, along with many other mini IoT security projects I have worked on along the way. I have also provided useful learning resources such as custom labs/challenges for some topics.&#x20;
+I have curated a roadmap for those who wants to get started in IoT hacking. It contains everything I have learnt while researching on the Linksys E1200 v2 router, along with many other mini IoT security projects I have worked on along the way. I also provided useful learning resources such as custom labs/challenges for some topics
 
+{% embed url="https://jarrettgxz-sec.gitbook.io/penetration-testing-ethical-hacking-concepts/iot-hardware-hacking/research-projects/linksys-e1200-v2" %}
 
-
-View the **full video series** here:
+**View the full video series here**:
 
 {% embed url="https://youtube.com/playlist?list=PLalE6jh-kg58&si=6Mh_7Le8BZOLrw-R" %}
 
@@ -20,13 +20,16 @@ View the **full video series** here:
 
 1. **Search Engine**
 
-* Standard keyword search terms to locate publicly available pages for broad searching
-* **Google dork**: Advanced search operators for precise searching
-*   Information we can gather:
+* **Google dork**
+  * use special search operators within a Google search to filter results
+* **Wayback machine**
+  * to discover resources not indexed by Google&#x20;
+*   **Information we can gather**:
 
     * Firmware download links
     * GNU General Public License (GPL) source code
     * Technical documentation (eg. hardware datasheets, CPU model, software architecture)
+    * Third-party software license
     * Known vulnerabilities/CVEs and public proof-of-concept (PoC) references
     * End-of-Life (EoL) and End-of-Support (EoS) lifecycle dates
     * Release notes, vendor patch histories
@@ -36,19 +39,14 @@ View the **full video series** here:
 
 2. **Regulatory Database** (**FCC**: Federal Communications Commission)
 
-* Query regulatory filings to inspect hardware details before acquiring physical access:
-  * Internal hardware images to identify component layouts and potential debug interfaces (e.g., UART)
-  * External images
+*   Query regulatory filings to inspect hardware details before acquiring physical access
+
+    * Internal hardware images to identify component layouts and potential debug interfaces (e.g., UART, JTAG)
+    * External image
 
 
 
-3. **Third-party Software License Notice**
-
-* ...
-
-
-
-4. **Vulnerability & Exploit Databases**
+3. **Vulnerability & Exploit Databases**
 
 * Aggregate public threat intelligence information across repositories:
   * CVE repositories (eg. cve.org, nvd.nist.gov) for standardized vulnerability information
@@ -60,12 +58,6 @@ View the **full video series** here:
 **Lab exercise**
 
 * ...
-
-
-
-**Linksys E1200 v2 router research reference**
-
-{% embed url="https://jarrettgxz-sec.gitbook.io/penetration-testing-ethical-hacking-concepts/iot-hardware-hacking/research-projects/linksys-e1200-v2" %}
 
 ## <mark style="color:red;">**--— COMING SOON! -----—**</mark>&#x20;
 
