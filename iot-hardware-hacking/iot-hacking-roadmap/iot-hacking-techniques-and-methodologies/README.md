@@ -4,17 +4,13 @@
 
 
 
-I have curated a roadmap for those who wants to get started in IoT hacking. It contains everything I have learnt while researching on the [Linksys E1200](https://jarrettgxz-sec.gitbook.io/penetration-testing-ethical-hacking-concepts/iot-hardware-hacking/research-projects/linksys-e1200-v2) v2 router, along with many other mini IoT security projects I have worked on along the way.
-
-I have provided useful learning resources such as custom labs/challenges for some topics. I aim to release a video for each topic on a weekly basis. You may follow me on Instagram for updates:
-
-[https://www.instagram.com/jarrettgxz](https://www.instagram.com/jarrettgxz)
+I have curated a roadmap for those who wants to get started in IoT hacking. It contains everything I have learnt while researching on the [Linksys E1200](https://jarrettgxz-sec.gitbook.io/penetration-testing-ethical-hacking-concepts/iot-hardware-hacking/research-projects/linksys-e1200-v2) v2 router, along with many other mini IoT security projects I have worked on along the way. I have also provided useful learning resources such as custom labs/challenges for some topics.&#x20;
 
 
 
 View the **full video series** here:
 
-{% embed url="https://www.youtube.com/playlist?list=PLalE6jh-kg58" %}
+{% embed url="https://youtube.com/playlist?list=PLalE6jh-kg58&si=6Mh_7Le8BZOLrw-R" %}
 
 ## **1. IoT information gathering (OSINT)**
 
@@ -45,7 +41,7 @@ View the **full video series** here:
 
 
 
-3. Software Bill Of Materials (SBOM)
+3. **Software Bill Of Materials** (**SBOM**)
 
 * ...
 
@@ -69,6 +65,8 @@ View the **full video series** here:
 **Linksys E1200 v2 router research reference**
 
 {% embed url="https://jarrettgxz-sec.gitbook.io/penetration-testing-ethical-hacking-concepts/iot-hardware-hacking/research-projects/linksys-e1200-v2" %}
+
+## <mark style="color:red;">**--— COMING SOON! -----—**</mark>&#x20;
 
 ## **2. Hardware interactions & debug console access (UART)**
 
