@@ -180,7 +180,7 @@
 * [🛣️ IoT Hacking Roadmap](iot-hardware-hacking/iot-hacking-roadmap/README.md)
   * [Basic Concepts for IoT Hacking](iot-hardware-hacking/iot-hacking-roadmap/fundamental-ethical-hacking-concepts.md)
   * [IoT Hacking Techniques & Methodologies](iot-hardware-hacking/iot-hacking-roadmap/iot-hacking-techniques-and-methodologies/README.md)
-    * [1. IoT reconnaissance/Information gathering (OSINT)](iot-hardware-hacking/iot-hacking-roadmap/iot-hacking-techniques-and-methodologies/1.-iot-reconnaissance-information-gathering-osint.md)
+    * [1. IoT Information gathering (OSINT)](iot-hardware-hacking/iot-hacking-roadmap/iot-hacking-techniques-and-methodologies/1.-iot-reconnaissance-information-gathering-osint.md)
     * [2. Hardware interactions & debug console access (UART)](iot-hardware-hacking/iot-hacking-roadmap/iot-hacking-techniques-and-methodologies/2.-hardware-interactions-and-debug-console-access-uart.md)
     * [3. Firmware/Binary emulation](iot-hardware-hacking/iot-hacking-roadmap/iot-hacking-techniques-and-methodologies/3.-firmware-binary-emulation.md)
     * [4. IoT software/system enumeration](iot-hardware-hacking/iot-hacking-roadmap/iot-hacking-techniques-and-methodologies/4.-iot-software-system-enumeration.md)

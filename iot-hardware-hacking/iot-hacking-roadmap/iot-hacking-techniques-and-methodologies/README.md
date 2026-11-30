@@ -25,6 +25,7 @@ View the **full video series** here:
 *   Information we can gather:
 
     * Firmware download links
+    * GNU General Public License (GPL) source code
     * Technical documentation (eg. hardware datasheets, CPU model, software architecture)
     * Known vulnerabilities/CVEs and public proof-of-concept (PoC) references
     * End-of-Life (EoL) and End-of-Support (EoS) lifecycle dates
