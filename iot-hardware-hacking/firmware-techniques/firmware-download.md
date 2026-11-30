@@ -1,10 +1,14 @@
 # Firmware download
 
-### 1. General
+### \*\*Safety Notice
+
+> Take precaution when interacting with links provided in this page. I have simply listed out those that were found from Google dorking, but have not checked for authenticity or presence of malware, etc.
 
 #### 1.1 Public FTP (for most brands and models)
 
 {% embed url="http://ftp.ufanet.ru/pub/firmware/" %}
+
+{% embed url="https://holeinthewall4u.com/advanced_router_maintenance/gakinaction.ddns.net_big_folders/OEM_Firmware/" %}
 
 #### 1.2 Others
 
@@ -70,9 +74,12 @@ https://web.archive.org/cdx/search/cdx?url=downloads.linksys.com/support/assets/
 
 * Firmware
 
-{% code title="google dork" %}
-```
-intitle:"index of" ("dlink" OR "d-link") firmware
+{% code title="google dork" overflow="wrap" %}
+```shellscript
+intitle:"index of" dlink firmware 
+intitle:"index of" dlink firmware  -site:ftp.dlink.ru # to exclude popular results and find lesser known ones
+
+intitle:"index of" ("dlink" OR "d-link") firmware # to be more precise
 ```
 {% endcode %}
 
@@ -81,6 +88,8 @@ intitle:"index of" ("dlink" OR "d-link") firmware
 {% embed url="https://ftp.dlink.com.tr/pub" %}
 
 {% embed url="https://legacyfiles.us.dlink.com/" %}
+
+{% embed url="https://support.d-link.ru/pub/" %}
 
 #### 3.2 Finding specific models
 
