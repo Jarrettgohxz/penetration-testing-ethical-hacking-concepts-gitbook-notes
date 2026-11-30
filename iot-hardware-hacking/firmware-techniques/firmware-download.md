@@ -21,20 +21,32 @@ site:sourceforge.net linksys e1200
 
 #### 2.1 Firmware download
 
+> Refer to the case study on [Linksys E1200](https://jarrettgxz-sec.gitbook.io/penetration-testing-ethical-hacking-concepts/iot-hardware-hacking/research-projects/linksys-e1200-v2/1.-initial-research-osint#id-3.-firmware-downloads-google-dorks)
+
 The firmware were found to be available at the following URL structures:
 
 ```
-https://downloads.linksys.com/downloads/FW_MODELNAME_VERSION_RELEASEDATE.bin
+https://downloads.linksys.com/downloads/firmware/FW_MODELNAME_VERSION_RELEASEDATE.bin
 https://downloads.linksys.com/support/assets/firmware/FW_MODELNAME_VERSION_RELEASEDATE.bin
 ```
 
 With this information, we can craft the wayback machine CDX APIs to find firmware links that are not indexed anymore on the public internet:
 
-```
-https://web.archive.org/cdx/search/cdx?url=downloads.linksys.com/downloads/*&filter=original:.*MODELNAME.*(bin|img)$&collapse=urlkey&output=text 
-https://web.archive.org/cdx/search/cdx?url=downloads.linksys.com/support/assets/firmware/*&filter=original:.*MODELNAME.*(bin|img)$&collapse=urlkey&output=text 
+**Wayback CDX API query:**
 
+> Replace **MODELNAME** with the specific model name
+
+{% code overflow="wrap" %}
 ```
+https://web.archive.org/cdx/search/cdx?url=downloads.linksys.com/downloads/firmware/*&filter=original:.*MODELNAME.*(bin|img)$&collapse=urlkey&output=text
+```
+{% endcode %}
+
+{% code overflow="wrap" %}
+```
+https://web.archive.org/cdx/search/cdx?url=downloads.linksys.com/support/assets/firmware/*&filter=original:.*MODELNAME.*(bin|img)$&collapse=urlkey&output=text 
+```
+{% endcode %}
 
 `.*` : To match any values
 
