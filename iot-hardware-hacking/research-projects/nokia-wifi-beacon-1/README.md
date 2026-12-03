@@ -1,6 +1,6 @@
 # Nokia Wifi Beacon 1
 
-
+{% file src="../../../.gitbook/assets/rootfs.zip" %}
 
 <figure><img src="../../../.gitbook/assets/IMG_6445.HEIC.jpg" alt="" width="563"><figcaption></figcaption></figure>
 

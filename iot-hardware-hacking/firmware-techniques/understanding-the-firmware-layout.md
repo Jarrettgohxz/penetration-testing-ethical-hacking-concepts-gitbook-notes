@@ -1,8 +1,10 @@
 # Understanding the firmware layout
 
-## Full firmware image `(.bin)`
+## Full firmware image `(.bin`, `.img)`
 
-> This will be the image we use when flashing directly on the physical hardware chip
+> The extension for this firmware file type will usually be `.bin` or `.img`
+>
+> This will be the 'full' firmware image provided by vendors for firmware upgrades (even though some vendors may omit the top layers (refer to the next extracted image version below). This image can also be used for direct flashing on the hardware
 
 A full firmware `(.bin`, `.img`) file contains multiple layers:
 
@@ -109,7 +111,9 @@ Disassembly of section .data:
 
 ## Extracted/operational/logical firmware image `(.trx)`
 
-> This will be the image we use for [emulation](https://jarrettgxz-sec.gitbook.io/penetration-testing-ethical-hacking-concepts/iot-hardware-hacking/techniques/firmware/firmware-emulation), or that is provided as an image to the web UI firmware upgrade page
+> The extension for this firmware file type will usually be `.trx`
+>
+> This will be the image we use for [emulation](https://jarrettgxz-sec.gitbook.io/penetration-testing-ethical-hacking-concepts/iot-hardware-hacking/techniques/firmware/firmware-emulation), or that is provided as an image to the web UI firmware upgrade page. This image can also be used for direct flashing on the hardware
 
 ### Example 1 (Linksys E1200)
 
