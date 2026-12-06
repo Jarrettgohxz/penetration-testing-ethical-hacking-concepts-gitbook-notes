@@ -24,7 +24,7 @@ According to the typical 20 pin header layout, there are a few possible arrangem
 
 {% embed url="https://openwrt.org/docs/techref/hardware/port.jtag" %}
 
-<div><figure><img src="../../../.gitbook/assets/image (4).png" alt="" width="156"><figcaption><p>openwrt.org (appears to be MIPS architecture)</p></figcaption></figure> <figure><img src="../../../.gitbook/assets/image (271).png" alt="" width="266"><figcaption></figcaption></figure></div>
+<div><figure><img src="../../../.gitbook/assets/image (4).png" alt="" width="156"><figcaption><p>#1-openwrt.org (appears to be MIPS architecture)</p></figcaption></figure> <figure><img src="../../../.gitbook/assets/image (271).png" alt="" width="266"><figcaption></figcaption></figure></div>
 
 The VATICS Vivaldi component here is the CPU/SoC (System-on-Chip). Even though I was not able to  find details on the specific model D4N3L-010, a Google search indicated that it is likely running an ARM architecture
 
@@ -79,7 +79,7 @@ We will perform the following steps to use a digital multimeter to map out each 
 
 4. Identify pin 2
 
-* If it does not 'beep', it is not GND
+* If it does not 'beep', it is not GND and certainly not the JTAG layout as proposed by openwrt.org (refer to image labelled #1-openwrt.org at the top of this section)
 * We can test if its the ARM-20 JTAG layout, by checking for VSUPPLY
 * ...
 
