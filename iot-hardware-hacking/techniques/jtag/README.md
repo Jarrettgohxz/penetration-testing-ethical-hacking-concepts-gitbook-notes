@@ -6,7 +6,7 @@ From an IoT hacking perspective, it can be used to extract/flash firmware, or pe
 
 {% embed url="https://www.xjtag.com/about-jtag/what-is-jtag/" %}
 
-Refer to the [case study](https://jarrettgxz-sec.gitbook.io/penetration-testing-ethical-hacking-concepts/iot-hardware-hacking/techniques/jtag/case-study-vivotek-pt7317) on the Vivotek PT7317 camera
+Refer to the [case study ](https://jarrettgxz-sec.gitbook.io/penetration-testing-ethical-hacking-concepts/iot-hardware-hacking/techniques/jtag/case-study-vivotek-pt7317-network-camera)on the Vivotek PT7317 camera
 
 <figure><img src="../../../.gitbook/assets/image (6).png" alt="" width="500"><figcaption></figcaption></figure>
 
