@@ -1,12 +1,12 @@
 # 3. Hardware interactions
 
-<figure><img src="../../../.gitbook/assets/image (108).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/image (108).png" alt=""><figcaption></figcaption></figure>
 
 ## 1. Identifying Ground points
 
 By looking at the PCB, we can identify a few potential candidates for the Ground points:
 
-<figure><img src="../../../.gitbook/assets/image (107).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/image (107).png" alt=""><figcaption></figcaption></figure>
 
 In the following video, I demonstrate how we can use the digital multimeter in continuity mode to test the GND points
 
@@ -19,7 +19,7 @@ In the following video, I demonstrate how we can use the digital multimeter in c
 
 **Confirmed GND points:**
 
-<figure><img src="../../../.gitbook/assets/image (109).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/image (109).png" alt=""><figcaption></figcaption></figure>
 
 ## 2. Identifying UART pins (TX, RX, GND, 3.3V)
 
@@ -34,9 +34,9 @@ The following outlines the characteristics of each pin:
 3. **GND**: drops and stabilizes at 0.00V
 4. **3.3V**: fluctuates slightly before stabilizing at 3.3V (more erratic fluctuation that **RX**)
 
-{% file src="../../../.gitbook/assets/IMG_5654.HEIC" %}
+{% file src="../../../../.gitbook/assets/IMG_5654.HEIC" %}
 
-{% file src="../../../.gitbook/assets/IMG_5654.HEIC" %}
+{% file src="../../../../.gitbook/assets/IMG_5654.HEIC" %}
 
 ## 3. Taking a closer look at TX+RX
 
@@ -46,4 +46,4 @@ In the following video, we focus on the voltage values of the TX and RX pins rig
 
 ## 4. UART pins layout
 
-<figure><img src="../../../.gitbook/assets/image (110).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/image (110).png" alt=""><figcaption></figcaption></figure>
