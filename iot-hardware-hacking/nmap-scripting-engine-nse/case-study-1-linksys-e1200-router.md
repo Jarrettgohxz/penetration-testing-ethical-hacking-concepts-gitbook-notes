@@ -42,7 +42,7 @@ $ nmap -sU -p- --top-ports 20 <TARGET>
 $ nmap -sU -T4 --max-retries 2 <TARGET>
 ```
 
-<figure><img src="../../.gitbook/assets/image (1) (1) (1).png" alt="" width="563"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (1) (1) (1) (1).png" alt="" width="563"><figcaption></figcaption></figure>
 
 <figure><img src="../../.gitbook/assets/image (2) (1).png" alt="" width="563"><figcaption></figcaption></figure>
 

@@ -51,7 +51,7 @@ Move through with the installation steps. Select "Install Ubuntu" and proceed wi
 
 Select "Erase disk and install Ubuntu". This will not affect your host operating system.
 
-<figure><img src="../../.gitbook/assets/image (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 Wait for the installation steps to complete. Please be patient as this step may take awhile.
 

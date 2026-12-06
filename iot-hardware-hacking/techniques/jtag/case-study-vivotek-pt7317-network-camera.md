@@ -2,25 +2,39 @@
 
 <div><figure><img src="../../../.gitbook/assets/image (3).png" alt="" width="261"><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/image (2).png" alt="" width="302"><figcaption></figcaption></figure></div>
 
+
+
+<div><figure><img src="../../../.gitbook/assets/top-wificard-removed1.jpg" alt=""><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/bottom.jpg" alt=""><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/top.jpg" alt=""><figcaption></figcaption></figure></div>
+
+
+
 ## Hardware&#x20;
 
-The following presents the image from the likely JTAG component on this camera
+The following presents the image from the likely JTAG component on this camera. Notice the label "ICE", which commonly refers to **In-Circuit Emulation**. In this case, it indicates that the JTAG:
 
-<figure><img src="../../../.gitbook/assets/image.png" alt="" width="563"><figcaption><p>Bottom side of PCB</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/shapes at 26-12-06 18.20.02.png" alt="" width="375"><figcaption></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/image (1).png" alt="" width="563"><figcaption><p>Top side of PCB</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (1) (1).png" alt="" width="375"><figcaption><p>Top side of PCB</p></figcaption></figure>
 
 ## Initial mapping (theoretical)&#x20;
 
-According to the typical 20 pin header layout (refer to [documentation](https://openwrt.org/docs/techref/hardware/port.jtag)): <br>
+According to the typical 20 pin header layout, there are a few possible arrangements:&#x20;
 
-<figure><img src="../../../.gitbook/assets/image (4).png" alt="" width="234"><figcaption></figcaption></figure>
+{% embed url="http://www.jtagtest.com/pinouts/arm20" %}
+
+{% embed url="https://openwrt.org/docs/techref/hardware/port.jtag" %}
+
+<div><figure><img src="../../../.gitbook/assets/image (4).png" alt="" width="156"><figcaption><p>openwrt.org (appears to be MIPS architecture)</p></figcaption></figure> <figure><img src="../../../.gitbook/assets/image (271).png" alt="" width="266"><figcaption></figcaption></figure></div>
+
+The VATICS Vivaldi component here is the CPU/SoC (System-on-Chip). Even though I was not able to  find details on the specific model D4N3L-010, a Google search indicated that it is likely running an ARM architecture
+
+<figure><img src="../../../.gitbook/assets/image (269).png" alt=""><figcaption></figcaption></figure>
 
 **Pin 1** is marked by a square thick pad as we can see on the bottom right:
 
 <figure><img src="../../../.gitbook/assets/shapes at 26-12-06 15.04.38.png" alt="" width="563"><figcaption></figcaption></figure>
 
-The row that aligns with pin 1 (labelled in the diagram as **nTRST** - not confirmed on the actual board) contains the **TDI**, **TDO**, **TMS**, **TCK** headers
+The row that aligns with pin 1 (labelled in the diagram as **nTRST** or **VREF** - not confirmed on the actual board) contains the **TDI**, **TDO**, **TMS**, **TCK** headers
 
 > Note that pin 1 may also correspond to **Vcc**, depending on the JTAG style. Refer to the [JTAG notes](https://jarrettgxz-sec.gitbook.io/penetration-testing-ethical-hacking-concepts/iot-hardware-hacking/techniques/jtag) to understand what each means
 
@@ -57,10 +71,15 @@ We will perform the following steps to use a digital multimeter to map out each 
 
 * Set the multimeter to **DC voltage** mode
 * Place the black probe on GND, and red probe on pin 1:
-  * _Pin 1 is Vcc_: 3.3V output
+  * _Pin 1 is Vcc_: 3.3V steady output
   * _PIn 1 is nTRST_: near 0V
+* ..
 
-> Take note to note accidentally touch 2 pins at once with the red probe
+> Take note to NOT touch 2 pins at once with the red probe
 
-4. ...
+4. Identify pin 2
+
+* If it does not 'beep', it is not GND
+* We can test if its the ARM-20 JTAG layout, by checking for VSUPPLY
+* ...
 

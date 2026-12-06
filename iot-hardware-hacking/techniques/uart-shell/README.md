@@ -56,7 +56,7 @@ We can use the following methods to find potential UART interface candidates:
 * "UART"
 * "TX RX GND VCC"
 
-<figure><img src="../../../.gitbook/assets/image (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1).png" alt=""><figcaption><p>image from tcm-sec.com</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1).png" alt=""><figcaption><p>image from tcm-sec.com</p></figcaption></figure>
 
 **b. Visual appearance**
 
@@ -64,7 +64,7 @@ If there are no obvious labels on the device, we can still identify an UART inte
 
 * 4-5 gold-plated _**hole**_ or _**oval/circular shaped**_ portions aligned in a neat row
 
-<figure><img src="../../../.gitbook/assets/image (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="../../../.gitbook/assets/image (99) (1).png" alt=""><figcaption><p><a href="https://www.youtube.com/watch?v=R82pt4rLhBQ">https://www.youtube.com/watch?v=R82pt4rLhBQ</a></p></figcaption></figure>
 
