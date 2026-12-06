@@ -80,6 +80,6 @@ Upon visiting `/vendor/composer`, I was presented with a index listing.
 
 Looking each file in this directory, I found out from the `/vendor/composer/installed.json` that this application uses `firebase/php-jwt v6.10.0`.
 
-<figure><img src="../../../../.gitbook/assets/image (3) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/image (3) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
 {% endstep %}
 {% endstepper %}

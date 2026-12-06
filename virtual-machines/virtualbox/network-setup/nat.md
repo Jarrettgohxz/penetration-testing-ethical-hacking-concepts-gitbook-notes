@@ -20,23 +20,19 @@ Given the following configurations:
 1. Guest machine in a "_**NAT"**_ network setting(note: this is different from the "_**NAT network"**_ network setting)
 2. Host machine with 2 services running: `111/tcp`, `631/tcp`, IP: `10.0.2.2` — this is the NAT gateway IP for the guest machine
 
-
-
 The following image below displays the output from an `nmap` scan on the host machine (from the guest machine).
 
 <figure><img src="../../../.gitbook/assets/image (11).png" alt=""><figcaption></figcaption></figure>
 
-
-
 The image below displays the output from 3 commands:
 
 1. TCP connection to the host machine at port _**111**_ (with _netcat_)
-2. TCP connection at port _**631**_&#x20;
+2. TCP connection at port _**631**_
 3. TCP connection at port _**632**_ — for control purposes
 
 Notice that the response shows that ports _**111**_ and _**631**_ are open, while connection to port _**632**_ is reufsed — port is closed.
 
-<figure><img src="../../../.gitbook/assets/image (7) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (7) (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 ### Conclusion
 

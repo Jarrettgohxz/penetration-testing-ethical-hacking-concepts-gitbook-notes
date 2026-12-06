@@ -204,6 +204,7 @@
     * [Resources](iot-hardware-hacking/techniques/uart-shell/resources.md)
   * [System enumeration](iot-hardware-hacking/techniques/system-enumeration.md)
   * [JTAG](iot-hardware-hacking/techniques/jtag/README.md)
+    * [Case study: Vivotek PT7317 Network Camera](iot-hardware-hacking/techniques/jtag/case-study-vivotek-pt7317-network-camera.md)
     * [Resources](iot-hardware-hacking/techniques/jtag/resources.md)
 * [Firmware techniques](iot-hardware-hacking/firmware-techniques/README.md)
   * [Understanding the firmware layout](iot-hardware-hacking/firmware-techniques/understanding-the-firmware-layout.md)

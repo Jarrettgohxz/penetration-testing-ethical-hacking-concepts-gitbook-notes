@@ -42,9 +42,9 @@ $ nmap -sU -p- --top-ports 20 <TARGET>
 $ nmap -sU -T4 --max-retries 2 <TARGET>
 ```
 
-<figure><img src="../../.gitbook/assets/image (1) (1).png" alt="" width="563"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (1) (1) (1).png" alt="" width="563"><figcaption></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/image (2).png" alt="" width="563"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (2) (1).png" alt="" width="563"><figcaption></figcaption></figure>
 
 * domain (53/udp)
 * upnp (1900/udp)
@@ -58,7 +58,7 @@ $ nmap -A <TARGET> # scan all TCP ports
 $ nmap -O -sV -sC --traceroute <TARGET>
 ```
 
-<figure><img src="../../.gitbook/assets/image (3).png" alt="" width="541"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (3) (1).png" alt="" width="541"><figcaption></figcaption></figure>
 
 * **Linksys E1200** WAP (Wireless Access Point)
 * **Linux 2.6.22** (based on Nmap fingerprinting database)
@@ -86,7 +86,7 @@ $ nmap --script broadcast-upnp-info <TARGET>
 $ nmap -sU -p1900 --script upnp-info <TARGET>
 ```
 
-<figure><img src="../../.gitbook/assets/image (4).png" alt="" width="563"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (4) (1).png" alt="" width="563"><figcaption></figcaption></figure>
 
 <figure><img src="../../.gitbook/assets/image (251).png" alt="" width="563"><figcaption></figcaption></figure>
 

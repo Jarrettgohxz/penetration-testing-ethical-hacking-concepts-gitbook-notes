@@ -2,9 +2,13 @@
 
 JTAG (Joint Test Action Group) is a hardware interface and industry standard (**IEEE 1149.1)** used to test printed circuit boards (PCBs), program chips, and debug embedded devices. It allows engineers to check connections and talk to internal chip logic through a serial port without needing physical test probes on every pin
 
-From an IoT hacking perspective, it&#x20;
+From an IoT hacking perspective, it can be used to extract/flash firmware, or perform kernel-level debugging
 
 {% embed url="https://www.xjtag.com/about-jtag/what-is-jtag/" %}
+
+Refer to the [case study](https://jarrettgxz-sec.gitbook.io/penetration-testing-ethical-hacking-concepts/iot-hardware-hacking/techniques/jtag/case-study-vivotek-pt7317) on the Vivotek PT7317 camera
+
+<figure><img src="../../../.gitbook/assets/image (6).png" alt="" width="500"><figcaption></figcaption></figure>
 
 ## 1. JTAG boundary scan
 
@@ -16,7 +20,7 @@ A method for testing electrical connections on a printed circuit board (PCB) and
 
 ## 2. Test Access Port (TAP)
 
-The Test Access Port (TAP) defines the headers on the JTAG interface itself: TCK, TMS, TDI, TDO, TRST, etc. and appears as two rows of 4-6 pins aligned in parallel
+The Test Access Port (TAP) defines the headers on the JTAG interface itself: **TCK**, **TMS**, **TDI**, **TDO**, **TRST**, etc. and appears as two rows of 4-6 pins aligned in parallel
 
 * different manufacturers may define their own arrangement of the headers, but the core TAP specifications remain the same
 
