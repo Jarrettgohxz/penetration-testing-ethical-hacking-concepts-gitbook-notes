@@ -74,7 +74,7 @@
 * [LAN devices](upnp-exploitation/lan-devices.md)
 * [Compiled resources](upnp-exploitation/compiled-resources.md)
 
-## Network Reconnaissance & Attacks
+## <i class="fa-ethernet">:ethernet:</i> Network Reconnaissance & Attacks
 
 * [What is network recon & attacks?](network-reconnaissance-and-attacks/what-is-network-recon-and-attacks.md)
 
@@ -108,7 +108,7 @@
 * [161 \~ SNMP](3-network-services-vulnerability-scanning-and-exploitation/161-snmp.md)
 * [3389 \~ RDP](network-services-vulnerability-scanning-and-exploitation/3389-rdp.md)
 
-## Vulnerability & exploitation
+## <i class="fa-bug">:bug:</i> Vulnerability & exploitation
 
 * [Database](vulnerability-and-exploitation/database.md)
 * [Metasploit](vulnerability-and-exploitation/metasploit/README.md)
@@ -120,7 +120,7 @@
 * [Misconfigurations](misconfigurations/README.md)
   * [.DS\_Store](misconfigurations/.ds_store.md)
 
-## Reverse Engineering/Binary Exploitation
+## <i class="fa-binary">:binary:</i> Reverse Engineering/Binary Exploitation
 
 * [Readings](reverse-engineering-binary-exploitation/readings.md)
 * [Resources](reverse-engineering-binary-exploitation/resources.md)
@@ -174,7 +174,7 @@
     * [Python3](reverse-engineering-binary-exploitation/tools/gdb-mona-ghidra-.../python3.md)
   * [Linux tools](binary-exploitation/tools/linux-tools.md)
 
-## IoT/hardware hacking
+## <i class="fa-microchip">:microchip:</i> IoT/hardware hacking
 
 * [How to get into IoT hacking?](iot-hardware-hacking/how-to-get-into-iot-hacking.md)
 * [🛣️ IoT Hacking Roadmap](iot-hardware-hacking/iot-hacking-roadmap/README.md)
@@ -246,7 +246,11 @@
 * [Nmap Scripting Engine (NSE)](iot-hardware-hacking/nmap-scripting-engine-nse/README.md)
   * [Case study 1 (Linksys E1200 router)](iot-hardware-hacking/nmap-scripting-engine-nse/case-study-1-linksys-e1200-router.md)
 
-## iotsec.tools
+## <i class="fa-screwdriver-wrench">:screwdriver-wrench:</i> iotsec.tools
+
+```yaml
+hidden: true
+```
 
 * [Introduction](iotsec.tools/introduction.md)
 * [Quick start](iotsec.tools/quick-start.md)
@@ -255,11 +259,11 @@
   * [shell, $](iotsec.tools/commands/shell-usd.md)
   * [firmwares](iotsec.tools/commands/firmwares.md)
 
-## Wireless Pentesting
+## <i class="fa-wireless">:wireless:</i> Wireless Pentesting
 
 * [Resources](wireless-pentesting/resources.md)
 
-## Web Exploitation
+## <i class="fa-globe-pointer">:globe-pointer:</i> Web Exploitation
 
 * [Resources](web-exploitation/resources.md)
 * [Introduction](web-exploitation/introduction.md)
@@ -299,7 +303,7 @@
   * [OWASP WSTG-SESS-10 \~ JSON Web Token (JWT)](web-exploitation/authentication-session-management/json-web-token-jwt.md)
   * [OWASP WSTG-ATHZ-05 \~ OAuth weaknesses](web-exploitation/authentication-session-management/oauth-weaknesses.md)
 
-## Payload obfuscation techniques
+## <i class="fa-eye-evil">:eye-evil:</i> Payload obfuscation techniques
 
 * [Resources](payload-obfuscation-techniques/resources.md)
 * [Techniques](payload-obfuscation-techniques/techniques.md)
@@ -354,7 +358,7 @@
 * [TOR](anonymity/tor.md)
 * [Obfuscation](anonymity/obfuscation.md)
 
-## Credentials brute-force/cracking
+## <i class="fa-binary-lock">:binary-lock:</i> Credentials brute-force/cracking
 
 * [Introduction](credentials-brute-force-cracking/introduction.md)
 * [Windows SAM database](credentials-brute-force-cracking/windows-sam-database.md)
@@ -367,7 +371,7 @@
   * [Hashcat](credentials-brute-force-cracking/tools/hashcat.md)
   * [hash-identifier](credentials-brute-force-cracking/tools/hash-identifier.md)
 
-## Post-exploitation
+## <i class="fa-hand-fist">:hand-fist:</i> Post-exploitation
 
 * [Gaining shell](post-exploitation/gaining-shell/README.md)
   * [netcat](post-exploitation/gaining-shell/netcat.md)
@@ -382,7 +386,7 @@
     * [SSH (reverse tunnel)](post-exploitation/lateral-movement-and-pivoting/tools/ssh-reverse-tunnel.md)
   * [SSH vs Ligolo-ng](post-exploitation/lateral-movement-and-pivoting/ssh-vs-ligolo-ng.md)
 
-## Privilege escalation
+## <i class="fa-person-arrow-up-from-line">:person-arrow-up-from-line:</i> Privilege escalation
 
 * [Linux](privilege-escalation/linux/README.md)
   * [Repositories](privilege-escalation/linux/repositories.md)
@@ -445,7 +449,7 @@
 * [Wordlists](tools-services/wordlists/README.md)
   * [cewl](tools-services/wordlists/cewl.md)
 
-## Professional report writing
+## <i class="fa-file-chart-column">:file-chart-column:</i> Professional report writing
 
 * [Report template](professional-report-writing/report-template/README.md)
   * [Web applicaton pentesting](professional-report-writing/report-template/web-applicaton-pentesting/README.md)
@@ -467,7 +471,7 @@
     * [Damn Vulnerable Web Application (DVWA)](practice/web-application-pentesting/damn-vulnerable-web-application-dvwa.md)
   * [Metasploitable 2](practice/metasploitable-2.md)
 
-## Forensics
+## <i class="fa-user-secret">:user-secret:</i> Forensics
 
 * [Steganography](forensics/steganography/README.md)
   * [Resources](forensics/steganography/resources.md)
@@ -478,7 +482,7 @@
     * [exiftool](forensics/steganography/tools/exiftool.md)
     * [stegcracker](forensics/steganography/tools/stegcracker.md)
 
-## Operational Security (OpSec)
+## <i class="fa-shield-check">:shield-check:</i> Operational Security (OpSec)
 
 * [Hardening](operational-security-opsec/hardening/README.md)
   * [General](operational-security-opsec/hardening/general.md)
@@ -492,7 +496,7 @@
   * [PDF](safe-document-viewer/pdf.md)
   * [.docx](safe-document-viewer/.docx.md)
 
-## Challenge write-ups
+## <i class="fa-pencil">:pencil:</i> Challenge write-ups
 
 * [CTFs/Labs/Challenges compilation](challenge-write-ups/ctfs-labs-challenges-compilation.md)
 * [OverTheWire](challenge-write-ups/overthewire/README.md)
@@ -541,11 +545,11 @@
   * [Pwn](challenge-write-ups/cscv-2025/pwn.md)
 * [CTF Cheatsheet](challenge-write-ups/ctf-cheatsheet.md)
 
-## AI prompt
+## <i class="fa-brain-circuit">:brain-circuit:</i> AI prompt
 
 * [ChatGPT](ai-prompt/chatgpt.md)
 
-## Windows/Active Directory
+## <i class="fa-windows">:windows:</i> Windows/Active Directory
 
 * [Introduction](windows-active-directory/introduction/README.md)
   * [Practice rooms/labs](windows-active-directory/introduction/practice-rooms-labs.md)

@@ -1,6 +1,6 @@
 # Basic Concepts for IoT Hacking
 
-This content provides an introduction to prerequisite knowledge required in the [IoT Hacking Roadmap](https://jarrettgxz-sec.gitbook.io/penetration-testing-ethical-hacking-concepts/iot-hardware-hacking/iot-hacking-roadmap) course.
+This content provides an introduction to prerequisite knowledge required in the subsequent [IoT Hacking Techniques & Methodologies](https://jarrettgxz-sec.gitbook.io/penetration-testing-ethical-hacking-concepts/iot-hardware-hacking/iot-hacking-roadmap/iot-hacking-techniques-and-methodologies) section
 
 ## **1.** Linux Fundamentals
 

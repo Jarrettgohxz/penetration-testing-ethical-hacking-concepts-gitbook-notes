@@ -55,9 +55,51 @@ I have curated a roadmap for those who wants to get started in IoT hacking. It c
 
 
 
-**Lab exercise**
+**Challenge overview**
 
-* ...
+In this exercise, we will practice basic OSINT concepts. A common resource would be the Federal Communications Commission (FCC) pages: a regulatory database that provides useful information about IoT devices
+
+You recently found out that the Linksys E1200 v2 wireless router contains multiple unpatched vulnerabilities/security flaws. You found a fellow researcher named `jarrettgxz` who performed extensive research on this router model, and has published his work on various platforms.
+
+Your goal for this challenge will be to perform OSINT on this router model, along with the related work this researcher have published. Refer to the `README.pdf` file provided to gather all the required portions to craft the final flag!
+
+Remember, all the information you need can be found online!&#x20;
+
+> Basic Google search queries are sufficient for this challenge, advanced Google dorks or Wayback machine APIs are not required (even though it can also be used to solve some of the questions).
+
+**Challenge solutions**
+
+1. ...
+2.
+3. Stack overflow CVE ID
+
+...
+
+<details>
+
+<summary>STACKOVERFLOW-CVE-ID</summary>
+
+...
+
+```
+linksys e1200 stack overflow
+```
+
+Or if you want to be more specific:
+
+{% code overflow="wrap" %}
+```
+site:nvd.nist.gov linksys e1200 "overflow"
+```
+{% endcode %}
+
+
+
+</details>
+
+...
+
+
 
 ## <mark style="color:red;">**--— COMING SOON! -----—**</mark>&#x20;
 
