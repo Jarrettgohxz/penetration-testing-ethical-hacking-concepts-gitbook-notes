@@ -1,6 +1,6 @@
 # Case study: Vivotek PT7317 Network Camera
 
-<div><figure><img src="../../../.gitbook/assets/image (3).png" alt="" width="261"><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/image (2).png" alt="" width="302"><figcaption></figcaption></figure></div>
+<div><figure><img src="../../../.gitbook/assets/image (3) (1).png" alt="" width="261"><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/image (2) (1).png" alt="" width="302"><figcaption></figcaption></figure></div>
 
 
 
@@ -14,7 +14,7 @@ The following presents the image from the likely JTAG component on this camera. 
 
 <figure><img src="../../../.gitbook/assets/shapes at 26-12-06 18.20.02.png" alt="" width="375"><figcaption></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/image (1) (1).png" alt="" width="375"><figcaption><p>Top side of PCB</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (1) (1) (1).png" alt="" width="375"><figcaption><p>Top side of PCB</p></figcaption></figure>
 
 ## Initial mapping (theoretical)&#x20;
 
@@ -24,7 +24,7 @@ According to the typical 20 pin header layout, there are a few possible arrangem
 
 {% embed url="https://openwrt.org/docs/techref/hardware/port.jtag" %}
 
-<div><figure><img src="../../../.gitbook/assets/image (4).png" alt="" width="156"><figcaption><p>#1-openwrt.org (appears to be MIPS architecture)</p></figcaption></figure> <figure><img src="../../../.gitbook/assets/image (271).png" alt="" width="266"><figcaption></figcaption></figure></div>
+<div><figure><img src="../../../.gitbook/assets/image (4) (1).png" alt="" width="156"><figcaption><p>#1-openwrt.org (appears to be MIPS architecture)</p></figcaption></figure> <figure><img src="../../../.gitbook/assets/image (271).png" alt="" width="266"><figcaption></figcaption></figure></div>
 
 The VATICS Vivaldi component here is the CPU/SoC (System-on-Chip). Even though I was not able to  find details on the specific model D4N3L-010, a Google search indicated that it is likely running an ARM architecture
 
