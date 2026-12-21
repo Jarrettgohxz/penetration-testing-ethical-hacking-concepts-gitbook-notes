@@ -243,6 +243,9 @@
     * [3. Bypassing restricted UART](iot-hardware-hacking/research-projects/nokia-wifi-beacon-1/3.-bypassing-restricted-uart.md)
     * [4. Vulnerability research (command injection)](iot-hardware-hacking/research-projects/nokia-wifi-beacon-1/4.-vulnerability-research-command-injection.md)
     * [References](iot-hardware-hacking/research-projects/nokia-wifi-beacon-1/references.md)
+  * [TP-Link HS100 Wi-Fi Smart Plug (v1.0)](iot-hardware-hacking/research-projects/tp-link-hs100-wi-fi-smart-plug-v1.0/README.md)
+    * [Hardware enumeration](iot-hardware-hacking/research-projects/tp-link-hs100-wi-fi-smart-plug-v1.0/hardware-enumeration.md)
+    * [Attack vectors](iot-hardware-hacking/research-projects/tp-link-hs100-wi-fi-smart-plug-v1.0/attack-vectors.md)
 * [Nmap Scripting Engine (NSE)](iot-hardware-hacking/nmap-scripting-engine-nse/README.md)
   * [Case study 1 (Linksys E1200 router)](iot-hardware-hacking/nmap-scripting-engine-nse/case-study-1-linksys-e1200-router.md)
 
