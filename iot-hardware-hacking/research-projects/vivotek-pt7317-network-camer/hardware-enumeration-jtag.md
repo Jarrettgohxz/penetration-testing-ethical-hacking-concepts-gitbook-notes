@@ -1,4 +1,4 @@
-# Case study: Vivotek PT7317 Network Camera
+# Hardware enumeration (JTAG)
 
 <div><figure><img src="../../../.gitbook/assets/image (3) (1).png" alt="" width="261"><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/image (2) (1).png" alt="" width="302"><figcaption></figcaption></figure></div>
 
@@ -10,7 +10,7 @@
 
 ## Hardware&#x20;
 
-The following presents the image from the likely JTAG component on this camera. Notice the label "ICE", which commonly refers to **In-Circuit Emulation**. In this case, it indicates that the JTAG:
+The following presents the image from the likely JTAG component on this camera. Notice the label "ICE", which commonly refers to **In-Circuit Emulation**. In this case, it indicates the JTAG:
 
 <figure><img src="../../../.gitbook/assets/shapes at 26-12-06 18.20.02.png" alt="" width="375"><figcaption></figcaption></figure>
 
