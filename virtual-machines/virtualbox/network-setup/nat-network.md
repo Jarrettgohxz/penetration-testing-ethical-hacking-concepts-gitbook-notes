@@ -18,20 +18,20 @@ This network configuration is similar to the "_**NAT**_" network settings, with 
 Given the following configurations:
 
 1. Guest machine in a "_**NAT network"**_ network setting (note: this is different from the "_**NAT "**_ network setting)
-2. Host machine with 2 services running: `111/tcp`, `631/tcp`, IP:  `10.0.22.1`&#x20;
+2. Host machine with 2 services running: `111/tcp`, `631/tcp`, IP: `10.0.22.1`
 
 > Note the 2 services are known to be running as with discovered when the guest machine is connected to the host with a "_**NAT**_" network setting.
 
 The following image below displays the output from an `nmap` scan on the host machine (from the guest machine). As we can see, the only service available is on port 53 (_DNS_).
 
-<figure><img src="../../../.gitbook/assets/image (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 The image below illustrates 3 connections:
 
-1. TCP connection to port 111 — connection refused, even though the service is actually running&#x20;
+1. TCP connection to port 111 — connection refused, even though the service is actually running
 2. TCP connection to port 112 — control purposes
 3. TCP connection to port 631 — connection refused, but
-4. &#x20;it is actually running, same as with port `111`
+4. it is actually running, same as with port `111`
 
 <figure><img src="../../../.gitbook/assets/image (9) (1) (1).png" alt=""><figcaption></figcaption></figure>
 

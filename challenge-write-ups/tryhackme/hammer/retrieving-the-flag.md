@@ -6,9 +6,9 @@ From the dashboard page (`/dashboard.php`), I tried executing a few common comma
 
 It appears that the application only allows the `ls` command. From the output, I noticed an interesting file: `188ade1.key`.
 
-<figure><img src="../../../.gitbook/assets/image (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
-Visiting the URL at `/188ade1.key` downloads a file with the content:&#x20;
+Visiting the URL at `/188ade1.key` downloads a file with the content:
 
 ```
 56058354efb3daa97ebab00fabd7a7d7
@@ -20,7 +20,7 @@ Upon analysis of the retrieved JWT token value (using [http://jwt.io/](http://jw
 
 Based on the [OWASP WSTG](https://github.com/OWASP/wstg/blob/master/document/4-Web_Application_Security_Testing/06-Session_Management_Testing/10-Testing_JSON_Web_Tokens.md) testing guide, I decided to test the JWT based vulnerabilities.
 
-I developed a Python script for the testing. First, we will need to login using the `login()`  function. This ensures that we retrieve a new `PHPSESSID` that is associated with the email. Secondly, a POST request will be send to the `/execute_command.php` path with the command in the request body — for code execution.
+I developed a Python script for the testing. First, we will need to login using the `login()` function. This ensures that we retrieve a new `PHPSESSID` that is associated with the email. Secondly, a POST request will be send to the `/execute_command.php` path with the command in the request body — for code execution.
 
 The following Python script is just an outline, the respective variables will be different for each test. The final exploit script can be found below.
 
@@ -113,11 +113,11 @@ headers = {
 
 ### 2. Weak HMAC Keys
 
-Default HMAC signing key (`firebase/php-jwt)`&#x20;
+Default HMAC signing key (`firebase/php-jwt)`
 
-From our previous enumeration, we have found out that the application uses `firebase/php-jwt v6.10.0` (refer to [https://jarrettgxz-sec.gitbook.io/offensive-security-concepts/write-ups/tryhackme/hammer/enumeration-active-recon/further-directory-discovery](https://jarrettgxz-sec.gitbook.io/offensive-security-concepts/write-ups/tryhackme/hammer/enumeration-active-recon/further-directory-discovery)).&#x20;
+From our previous enumeration, we have found out that the application uses `firebase/php-jwt v6.10.0` (refer to [https://jarrettgxz-sec.gitbook.io/offensive-security-concepts/write-ups/tryhackme/hammer/enumeration-active-recon/further-directory-discovery](https://jarrettgxz-sec.gitbook.io/offensive-security-concepts/write-ups/tryhackme/hammer/enumeration-active-recon/further-directory-discovery)).
 
-However, from research, it appears that this package does not employ any default signing keys.&#x20;
+However, from research, it appears that this package does not employ any default signing keys.
 
 #### Brute force cracking the HMAC key
 
@@ -148,11 +148,11 @@ Remove the `jwt.encode()` line, and retrieve the token from the existing cookies
 
 Output:
 
-<figure><img src="../../../.gitbook/assets/image (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 ### 3. Vulnerable `kid` header value
 
-In our application, a symmetric key is used.  Thus, the `kid` value defines the path used to look up a value to be used as the signing key.
+In our application, a symmetric key is used. Thus, the `kid` value defines the path used to look up a value to be used as the signing key.
 
 I attempted to change the `kid` value to `188ade1.key`, and encode a new JWT with the content of that file.
 
@@ -173,8 +173,6 @@ With the command: `cat /home/ubuntu/flag.txt`, I was able to retrieve the flag!
 <figure><img src="../../../.gitbook/assets/image (9) (1).png" alt=""><figcaption></figcaption></figure>
 
 We have found the answer to the final question: "_What is the content of the file /home/ubuntu/flag.txt?_": `THM{RUNANYCOMMAND1337}` .
-
-
 
 **FINAL Python script:**
 

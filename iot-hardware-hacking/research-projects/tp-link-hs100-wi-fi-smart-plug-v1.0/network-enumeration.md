@@ -2,7 +2,7 @@
 
 After powering on the main SoC board, we can connect to the Wi-Fi AP started by default on the smart plug (SSID: **TP-LINK\_Smart\_Plug\_XXXX**)
 
-<figure><img src="../../../.gitbook/assets/image (1).png" alt="" width="188"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (1) (1).png" alt="" width="188"><figcaption></figcaption></figure>
 
 <figure><img src="../../../.gitbook/assets/image (2).png" alt="" width="188"><figcaption></figcaption></figure>
 
@@ -12,7 +12,7 @@ Retrieve an IP address using the `dhclient` tool, and perform some Nmap scan to 
 $ dhclient <iface>
 ```
 
-<figure><img src="../../../.gitbook/assets/image.png" alt="" width="563"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (1).png" alt="" width="563"><figcaption></figcaption></figure>
 
 <figure><img src="../../../.gitbook/assets/image (3).png" alt="" width="563"><figcaption></figcaption></figure>
 
